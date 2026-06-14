@@ -1,72 +1,35 @@
-# Hi there, I'm Srinivasan 👋
-
-## About Me
+# Hi, I'm Srinivasan 👋
 
 🎓 Electronics and Communication Engineering Graduate
 
-🔧 Passionate about Embedded Systems, Firmware Development, and Electronics Design
+🔧 Interested in Embedded Systems, Firmware Development, and Electronics
 
 💻 Currently learning C Programming, Embedded C, and STM32 Development
 
-🚀 Interested in Microcontrollers, Real-Time Systems, Hardware-Software Integration, and Embedded Product Development
+## Skills
 
----
-
-## Technical Skills
-
-### Programming
-
-* C
-* Embedded C
-* python
-
-### Microcontrollers
-
-* STM32F103C8
-* Arduino
-* pic
-
-### Communication Protocols
-
-* UART
-* I2C
-* SPI
-
-### Tools
-
-* STM32CubeIDE
-* Arduino IDE
-* Git & GitHub
-
----
+* C, Embedded C
+* STM32F103C8, Arduino
+* UART, I2C, SPI
+* STM32CubeIDE, Arduino IDE, Git
 
 ## Featured Project
 
 ### STM32 Automatic Phase Monitoring and Changeover System
 
 * Phase failure detection
-* Low-voltage and abnormal-voltage detection
 * Automatic phase switching
-* Relay-based control
-* LCD monitoring interface
-
----
+* Voltage monitoring
+* Relay control system
 
 ## Currently Learning
 
 * C Programming
 * Data Structures
-* Advanced STM32 Development
-* Embedded Firmware Design
+* STM32 Development
 
----
+## Connect
 
-## Connect With Me
-
-💼 LinkedIn: http://www.linkedin.com/in/srinivasan-embedded
-
-💻 GitHub: github.com/srini-embedded
-
----
+💼 LinkedIn: linkedin.com/in/srinivasan-embedded
 
 *"Learning, building, and growing one project at a time."*
