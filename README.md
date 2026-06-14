@@ -63,7 +63,7 @@
 
 ## Connect With Me
 
-💼 LinkedIn: (http://www.linkedin.com/in/srinivasan-embedded)
+💼 LinkedIn: http://www.linkedin.com/in/srinivasan-embedded
 
 💻 GitHub: github.com/srini-embedded
 
