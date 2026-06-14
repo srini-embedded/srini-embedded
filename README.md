@@ -1,7 +1,9 @@
 # Hi, I'm Srinivasan 👋
 
 🎓 Electronics and Communication Engineering Graduate
+
 🔧 Interested in Embedded Systems, Firmware Development, and Electronics
+
 💻 Currently learning C Programming, Embedded C, and STM32 Development
 
 ## Skills
